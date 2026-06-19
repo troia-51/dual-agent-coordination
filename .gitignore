@@ -1,0 +1,12 @@
+# L3 staging (local only, don't commit)
+memory/l3/*
+!memory/l3/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
